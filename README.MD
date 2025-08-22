@@ -1,4 +1,4 @@
-# 🗳️ AuroVoice: Next-Gen DAO Voting Platform
+# 🗳️ AuroVoice: DAO Voting Platform
 
 ## 🔍 Project Summary
 
